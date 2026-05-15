@@ -41,3 +41,6 @@ test_driver.py   — Python automated test harness
 - Kernel/userspace memory boundary (copy_to/from_user)
 - ioctl command encoding (_IO, _IOR, _IOW macros)
 - Kernel ring buffer logging (printk, dmesg)
+
+<img width="894" height="464" alt="image" src="https://github.com/user-attachments/assets/2b957484-13e9-44e3-8888-c876daed85ed" />
+
