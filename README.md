@@ -28,10 +28,10 @@ make clean
 ```
 
 ## Project Structure
-mydriver.c       — kernel module source
-mydriver.h       — shared ioctl command definitions
-Makefile         — kernel build system integration
-test_ioctl.c     — C test program
+mydriver.c       — kernel module source  
+mydriver.h       — shared ioctl command definitions  
+Makefile         — kernel build system integration  
+test_ioctl.c     — C test program  
 test_driver.py   — Python automated test harness
 
 
